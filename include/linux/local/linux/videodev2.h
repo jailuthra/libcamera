@@ -8,7 +8,6 @@
 #include_next <linux/videodev2.h>
 
 #define V4L2_META_FMT_SENSOR_DATA v4l2_fourcc('S', 'E', 'N', 'S') /* Sensor Ancillary metadata */
-#define V4L2_META_FMT_BCM2835_ISP_STATS v4l2_fourcc('B', 'S', 'T', 'A') /* BCM2835 ISP image statistics output */
 
 /*
  * Line-based metadata formats. Remember to update v4l_fill_fmtdesc() when
