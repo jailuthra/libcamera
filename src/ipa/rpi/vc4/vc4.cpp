@@ -10,7 +10,7 @@
 #include <string.h>
 #include <sys/mman.h>
 
-#include <linux/bcm2835-isp.h>
+#include <linux/media/broadcom/bcm2835-isp.h>
 
 #include <libcamera/base/log.h>
 #include <libcamera/control_ids.h>
@@ -531,7 +531,8 @@ void IpaVc4::applyLS(const struct AlscStatus *lsStatus, Bcm2835Params &params)
 		.dmabuf = 0,
 		.ref_transform = 0,
 		.corner_sampled = 1,
-		.gain_format = GAIN_FORMAT_U4P10
+		.gain_format = BCM2835_ISP_GAIN_FORMAT_U4P10,
+		.padding = {0},
 	};
 
 	if (lsStatus) {
